@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://logician1122-code.github.io/sitemap.xml
